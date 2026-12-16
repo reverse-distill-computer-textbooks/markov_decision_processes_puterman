@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Sequential models in practice](docs/01.md)
+- [2. Specifying the decision model](docs/02.md)
+- [3. Building models across domains](docs/03.md)
+- [4. Planning with a deadline](docs/04.md)
+- [5. Objectives beyond a fixed horizon](docs/05.md)
+- [6. Discounting and the Bellman fixed point](docs/06.md)
+- [7. Lifetime rewards without geometric decay](docs/07.md)
+- [8. Throughput, gain, and transient value](docs/08.md)
+- [State-dependent average rewards](docs/09.md)
+- [Comparing policies as discounting vanishes](docs/10.md)
+- [Decisions at events in continuous time](docs/11.md)
+- [Appendix A. Markov-chain tools](docs/app-a.md)
+- [Appendix B. One-sided continuity](docs/app-b.md)
+- [Appendix C. Analytical tools](docs/app-c.md)
+- [Appendix D. Linear programs](docs/app-d.md)

@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Sequential models in practice",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Specifying the decision model",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Building models across domains",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Planning with a deadline",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Objectives beyond a fixed horizon",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Discounting and the Bellman fixed point",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Lifetime rewards without geometric decay",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Throughput, gain, and transient value",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "State-dependent average rewards",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "Comparing policies as discounting vanishes",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "Decisions at events in continuous time",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "Appendix A. Markov-chain tools",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Appendix B. One-sided continuity",
+    "file": "docs/app-b.md"
+  },
+  {
+    "title": "Appendix C. Analytical tools",
+    "file": "docs/app-c.md"
+  },
+  {
+    "title": "Appendix D. Linear programs",
+    "file": "docs/app-d.md"
+  }
+]

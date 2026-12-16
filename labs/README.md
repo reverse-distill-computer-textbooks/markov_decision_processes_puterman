@@ -1,0 +1,5 @@
+# Finite-horizon planning
+
+A binary controller earns `3*s-c*a` per period; its next state has probabilities given by the integer row weights divided by four. With zero terminal value, store the value for a horizon of `t` as an integer scaled by `4^t`. Backward dynamic programming maximizes over the two actions at each state and horizon. The independent oracle enumerates all deterministic Markov policies and recursively evaluates their complete successor trees without optimizing at intermediate states. Randomization does not improve a maximum of expected rewards in this finite setting.
+
+Run `python3 labs/finite_mdp.py` or `rustc --edition=2021 -D warnings labs/finite_mdp.rs -o /tmp/finite_mdp && /tmp/finite_mdp`. Append `--test` to compare against the oracle across horizons 0–4, both starting states, five transition weights, and six costs, including ties and deterministic transitions. The fixed exercise uses small horizons; extrapolating this integer scaling to arbitrarily large horizons will overflow Rust's integer range.
